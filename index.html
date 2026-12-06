@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MY DIGITAL CV | Istiqa Martesa</title>
+  <meta name="description"
+    content="Website CV pribadi Istiqa Martesa, mahasiswa Teknologi Informasi Universitas Teuku Umar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR (fitur 1: menu sticky + penanda menu aktif, fitur 2: hamburger di HP) ===== -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand">Istiqa Martesa</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navMenu" aria-label="Menu utama">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About Me</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#portfolio" class="nav-link">Portfolio</a>
+      <a href="#contact" class="nav-link">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== 1. HOME ===== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hello">Halo, saya</p>
+        <h1>Istiqa Martesa</h1>
+        <!-- Fitur 3: teks mengetik otomatis -->
+        <p class="typing-line"><span id="typing"></span><span class="cursor" aria-hidden="true">|</span></p>
+        <p class="hero-desc">Mahasiswa Teknologi Informasi Universitas Teuku Umar yang suka belajar hal baru dan membuat
+          solusi teknologi yang bermanfaat.</p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary">Lihat portofolio</a>
+          <a href="#contact" class="btn btn-ghost">Hubungi saya</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <!-- Letakkan file foto.jpeg di folder yang sama dengan index.html -->
+          <img id="profilePhoto" src="assets/foto.jpeg" alt="Foto Istiqa Martesa">
+          <span class="photo-fallback" id="photoFallback">IM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. ABOUT ME ===== -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About Me</h2>
+        <p class="lead">Saya Istiqa Martesa, lahir pada 23 Juli 2005. Saya mahasiswa dengan semangat belajar yang
+          tinggi, senang mengembangkan kemampuan dan mencoba hal-hal baru.</p>
+        <p>Saya tertarik pada bidang teknologi informasi dan ingin siap menghadapi dunia kerja sebagai profesional TI
+          yang kompeten dan kreatif.</p>
+
+        <!-- Fitur 4: motto yang bisa disalin -->
+        <blockquote class="motto" id="motto">
+          “Jangan takut untuk memulai, karena setiap langkah kecil adalah bagian dari perjalanan menuju kesuksesan.”
+        </blockquote>
+        <button class="btn btn-ghost small" id="copyMotto">Salin motto</button>
+        <span class="toast-inline" id="copyInfo" role="status"></span>
+      </div>
+    </section>
+
+    <!-- ===== 3. EDUCATION ===== -->
+    <section id="education" class="section alt">
+      <div class="container narrow">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li>
+            <h3>SD Panton Luas</h3>
+            <p>Pendidikan dasar</p>
+          </li>
+          <li>
+            <h3>SMP Negeri 3 Samadua</h3>
+            <p>Pendidikan menengah pertama</p>
+          </li>
+          <li>
+            <h3>SMA Negeri 1 Sawang</h3>
+            <p>Pendidikan menengah atas</p>
+          </li>
+          <li class="current">
+            <h3>Universitas Teuku Umar</h3>
+            <p>Program Studi Teknologi Informasi, Fakultas Teknik</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 4. SKILLS ===== -->
+    <section id="skills" class="section">
+      <div class="container narrow">
+        <h2>Skills</h2>
+        <p class="lead">Keterampilan yang saya gunakan dalam tugas kuliah dan proyek.</p>
+        <!-- Fitur 5: bar keterampilan beranimasi saat muncul di layar. Ubah angka data-level sesuai kemampuanmu -->
+        <div class="skills">
+          <div class="skill">
+            <div class="skill-head"><span>SQL</span><span class="pct">0%</span></div>
+            <div class="bar">
+              <div class="fill" data-level="75"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Figma</span><span class="pct">0%</span></div>
+            <div class="bar">
+              <div class="fill" data-level="80"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>DFD</span><span class="pct">0%</span></div>
+            <div class="bar">
+              <div class="fill" data-level="75"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>ERD</span><span class="pct">0%</span></div>
+            <div class="bar">
+              <div class="fill" data-level="70"></div>
+            </div>
+          </div>
+          <div class="skill">
+            <div class="skill-head"><span>Python</span><span class="pct">0%</span></div>
+            <div class="bar">
+              <div class="fill" data-level="65"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. EXPERIENCE & ACHIEVEMENT ===== -->
+    <section id="experience" class="section alt">
+      <div class="container">
+        <h2>Experience &amp; Achievement</h2>
+        <div class="exp-grid">
+          <article class="card">
+            <img class="card-img" src="assets/kerja-praktik.jpg" ik mengoperasikan sistem di komputer"
+              style="object-position: center 50%" loading="lazy">
+            <h3>Kerja Praktik</h3>
+            <p>Kerja praktik di Dinas Perpustakaan dan Kearsipan Aceh Barat, mengerjakan sistem inventaris barang
+              berbasis web (SIPIB).</p>
+          </article>
+          <article class="card">
+            <img class="card-img" src="assets/mentor.jpg" entor pada acara SIAT, Silaturahmi Anak Teknik"
+              loading="lazy">
+            <h3>Mentor SIAT (Silaturahmi Anak Teknik)</h3>
+            <p>Menjadi mentor pada acara Silaturahmi Anak Teknik (SIAT) di kampus, membimbing peserta dalam kegiatan
+              kelompok.</p>
+          </article>
+        </div>
+
+        <h3 class="sub-title">Sertifikat</h3>
+        <div class="cert-grid">
+          <a class="cert" href="assets/sertifikat-python-kaggle.jpg" <img src="assets/sertifikat-python-kaggle.jpg"
+            alt="Sertifikat Python dari Kaggle" loading="lazy">
+            <span>Python, Kaggle (25 Agustus 2025)</span>
+          </a>
+          <a class="cert" href="assets/sertifikat-studi-lanjut.jpg" <img src="assets/sertifikat-studi-lanjut.jpg"
+            alt="Sertifikat peserta Unlocking Academic Potential" loading="lazy">
+            <span>Peserta &ldquo;Unlocking Academic Potential: Studi Lanjut sebagai Kunci Sukses Karier Dosen&rdquo;,
+              Prodi Teknologi Informasi UTU</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. PORTFOLIO ===== -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <h2>Portfolio</h2>
+        <!-- Fitur 6: jendela detail (modal) saat kartu diklik -->
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <button class="work" data-cat="web" data-title="Sistem Informasi Pemesanan Keripik Pepaya"
+            data-img="assets/keripik-pepaya.jpg"
+            data-desc="Website pemesanan keripik pepaya berbasis web. Dibangun dengan PHP dan MySQL, dijalankan di XAMPP, dengan basis data untuk produk dan pesanan."
+            data-tech="PHP, MySQL, XAMPP">
+            <img class="work-img" src="assets/keripik-pepaya.jpg" ...> pepaya" loading="lazy">
+            <span class="tag">Web</span>
+            <h3>Sistem Informasi Pemesanan Keripik Pepaya</h3>
+            <p>PHP + MySQL</p>
+          </button>
+          <button class="work" data-cat="web" data-title="Website SIPIB (Sistem Inventaris Barang)"
+            data-img="assets/sipib-web.jpg"
+            data-desc="Sistem informasi inventaris barang berbasis web yang dibuat pada kerja praktik, mencakup pendataan barang dan perancangan sistem."
+            data-tech="Web, DFD, ERD, basis data">
+            <img class="work-img" src="assets/sipib-web.jpg" alt="Tampilan website SIPIB" loading="lazy">
+            <span class="tag">Web</span>
+            <h3>Website SIPIB</h3>
+            <p>Sistem inventaris barang</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. CONTACT ME ===== -->
+    <section id="contact" class="section alt">
+      <div class="container contact-wrap">
+        <div>
+          <h2>Contact Me</h2>
+          <p class="lead">Ingin berdiskusi atau bekerja sama? Hubungi saya lewat kontak berikut atau kirim pesan
+            langsung.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:istiqamartesa6@gmail.com">istiqamartesa6@gmail.com</a></li>
+            <li><span>WhatsApp</span><a href="https://wa.me/6285261234919" target="_blank"
+                rel="noopener">085261234919</a></li>
+            <li><span>Instagram</span><a href="https://instagram.com/Istiqamartesa454" target="_blank"
+                rel="noopener">@Istiqamartesa454</a></li>
+          </ul>
+        </div>
+
+        <!-- Fitur 8: formulir dengan validasi, mengirim lewat WhatsApp -->
+        <form id="contactForm" class="form" novalidate>
+          <label for="name">Nama</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+          <small class="error" id="nameError"></small>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <small class="error" id="emailError"></small>
+
+          <label for="message">Pesan</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <small class="error" id="messageError"></small>
+
+          <button type="submit" class="btn btn-primary">Kirim lewat WhatsApp</button>
+          <p class="form-info" id="formInfo" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Istiqa Martesa. MY DIGITAL CV.</p>
+  </footer>
+
+  <!-- Fitur 9: tombol kembali ke atas -->
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+
+  <!-- Jendela detail portofolio -->
+  <dialog id="workDialog" class="dialog">
+    <img id="dialogImg" class="dialog-img" alt="" hidden>
+    <h3 id="dialogTitle"></h3>
+    <p id="dialogDesc"></p>
+    <p class="dialog-tech"><strong>Teknologi:</strong> <span id="dialogTech"></span></p>
+    <button class="btn btn-primary small" id="dialogClose">Tutup</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
